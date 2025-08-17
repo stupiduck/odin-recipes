@@ -1,4 +1,4 @@
-#Recipes
+# Recipes
 
 This project is a wesbite that uses HTML to display recipies of dishes.
 It contains recipes for various dishes that are: pasta, dessert cake, cheese dip.
