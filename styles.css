@@ -19,3 +19,15 @@
     padding-inline-start: 0;
     text-align: center;
 }
+image {
+    display: inline;
+}
+.right {
+    display:inline;
+} /*TODO: Make this image on left wrap the description and ingredients*/
+h3 {
+    border-bottom: 1px dotted green;
+}
+a {
+    margin-left: 95%;
+}
