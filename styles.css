@@ -1,0 +1,18 @@
+* {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    background-color:antiquewhite;
+}
+.head {
+    text-align: center;
+}
+.recipes-list {
+    margin:10px;
+    font-size: x-large;
+    display: inline-block;
+    background-color: greenyellow;
+}
+
+#ulpad {
+    padding-inline-start: 0;
+    text-align: center;
+}
