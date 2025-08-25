@@ -11,7 +11,10 @@
     display: inline-block;
     background-color: greenyellow;
 }
-
+.recipes {
+    border:1px dashed red;
+    margin: 0px 50px
+}
 #ulpad {
     padding-inline-start: 0;
     text-align: center;
