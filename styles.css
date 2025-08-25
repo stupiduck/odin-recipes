@@ -1,6 +1,7 @@
 * {
     font-family:Verdana, Geneva, Tahoma, sans-serif;
     background-color:antiquewhite;
+    margin-left: 5px;
 }
 .head {
     text-align: center;
@@ -9,7 +10,6 @@
     margin:10px;
     font-size: x-large;
     display: inline-block;
-    background-color: greenyellow;
 }
 .recipes {
     border:1px dashed red;
